@@ -4,7 +4,7 @@ OroCommerce Sample Application
 What is OroCommerce?
 --------------------
 
-OroCommerce is an open-source Business to Business Commerce application built with flexibility in mind. It can be customized and extended to fit any B2B commerce needs.
+OroCommerce is a leading B2B eCommerce platform for distributors, wholesalers, and manufacturers. It can be customized and extended to fit any B2B commerce needs.
 You can find out more about OroCommerce at [www.orocommerce.com](https://www.orocommerce.com/).
 
 System Requirements
@@ -25,5 +25,5 @@ Resources
 
 License
 -------
- 
-[OSL-3.0](LICENSE) Copyright (c) 2015 - 2017, Oro, Inc.
+
+[OSL-3.0](LICENSE) Copyright (c) 2026 Oro Inc.
