@@ -1660,6 +1660,7 @@
                     "type": "tidelift"
                 }
             ],
+            "abandoned": true,
             "time": "2024-10-08T15:53:43+00:00"
         },
         {
